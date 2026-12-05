@@ -71,4 +71,4 @@ The workflow in `.github/workflows/` runs on every push to `main`:
 
 ## Author
 
-Parth, Data Science, DevOps and Cloud Computing 
+Rohit Sharma, Data Science, DevOps and Cloud Computing 
